@@ -8,6 +8,7 @@ on:
         - '.gitignore'
         - 'resources/**'
         - '.vscode/**'
+        - 'docs/**'
   workflow_dispatch:
 
 jobs:
