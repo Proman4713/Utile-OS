@@ -1,3 +1,3 @@
 ---
-Code of Conduct: code-of-conduct.md
+code-of-conduct.md: Code of Conduct
 ---
