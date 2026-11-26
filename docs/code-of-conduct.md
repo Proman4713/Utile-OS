@@ -1,7 +1,3 @@
----
-title: Code of Conduct
----
-
 # Utile Code of Conduct v1.0
 We want a productive, happy and agile community that can welcome new ideas in a complex field, improve every process every year, and foster collaboration between groups with very different needs, interests and skills.
 
