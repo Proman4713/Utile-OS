@@ -95,15 +95,7 @@ Before starting this project, I detailed a specific plan in [an older readme](./
 </details>
 
 ## Why?
-Utile OS started as an idea for my YouTube channel, [Codeswallop](https://youtube.com/@lots_of_codeswallop), where I plan to publish a series of video essays on Linux desktop system design and UX. For these videos, I'll need to research and address various pain points in the Linux desktop - with Ubuntu particularly serving as a starting point - that gradually accumulate into inexplicable frustration for a user transitioning from another OS. [Our website](https://utile-os-web.mailworker.workers.dev/) has a thorough description of Utile OS's goals.
-
-The YouTube videos are meant to talk from a technically unrestricted perspective where I can present pain points and what could be done about them without consistently looking into why one solution is - or isn't - realistic from a technical/backend perspective. This will give me more room to address the vast majority of pain points from a UX-only perspective and provide a framework that a technical organisation can use to set goals and later consider technical possibilities or implementations to determine what is worth pursuing first.
-
-If you want to read more from me about this, I'm pleased to say that there exists an unfortunate rant in the [old readme file](./README.old.md#why).
-
-This project serves as a container for everything that I dare to try to address these pain points.
-
-'**Utile**' (pronounced 'you-tile') is an old English word that meant 'Useful' and was popularly spoken before Shakespeare decided to first write the now-famous word. It comes from Middle French and still exists in French today. I specifically picked this word to highlight the helpfulness I want to provide with this project.
+Please read [01. Getting Started/What is Utile OS?](./docs/01.%20Getting%20Started/01-what-is-utile-os.md) for more information.
 
 ## Rights & Licensing
 - This project is licensed under the well-known GPL v3, which covers all the code and shell scripts written here. The license is available inside [`LICENSE.md`](LICENSE.md).
