@@ -7,13 +7,22 @@ const { Readable } = require('stream');
 const { execSync } = require('child_process');
 
 const SNAPS = [
+	// Remove once none of the below snaps use it anymore (defined as base in snapcraft.yml)
+	'core24?{}?stable',
 	'core26?{}?stable',
 	'snapd?{}?stable',
 	'desktop-security-center?{}?1/stable/ubuntu-26.04',
 	'firmware-updater?{}?1/stable/ubuntu-26.04',
-	// 'gnome-46-2404?{}?stable/ubuntu-26.04',
+	'gnome-46-2404?{}?stable/ubuntu-26.04',
+	/*
+		Uncertain, shown by validate-seed to be required for snapd-desktop-integration but doesn't
+		follow previous releases' naming conventions. Could be due to the reboot of UC Desktop.
+	*/
+	'gnome-core26?{}?stable/ubuntu-26.04',
 	'bare?{}?stable',
 	'gtk-common-themes?{}?stable/ubuntu-26.04',
+	// Also remove, though it is not clear when a snap would stop needing a mesa-XX04 version
+	'mesa-2404?{}?stable/ubuntu-26.04',
 	'mesa-2604?{}?stable/ubuntu-26.04',
 	'prompting-client?{}?1/stable/ubuntu-26.04',
 	'snap-store?{}?2/stable/ubuntu-26.04',
