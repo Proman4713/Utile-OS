@@ -5,6 +5,6 @@ source-iso/
 squashfs-root/
 temp/
 chroot/
-tooling/seed/
+tooling/seed*/
 *.iso
 *.bin

@@ -7,14 +7,14 @@ const { Readable } = require('stream');
 const { execSync } = require('child_process');
 
 const SNAPS = [
-	'core24?{}?stable',
+	'core26?{}?stable',
 	'snapd?{}?stable',
 	'desktop-security-center?{}?1/stable/ubuntu-26.04',
 	'firmware-updater?{}?1/stable/ubuntu-26.04',
-	'gnome-46-2404?{}?stable/ubuntu-26.04',
+	// 'gnome-46-2404?{}?stable/ubuntu-26.04',
 	'bare?{}?stable',
 	'gtk-common-themes?{}?stable/ubuntu-26.04',
-	'mesa-2404?{}?stable/ubuntu-26.04',
+	'mesa-2604?{}?stable/ubuntu-26.04',
 	'prompting-client?{}?1/stable/ubuntu-26.04',
 	'snap-store?{}?2/stable/ubuntu-26.04',
 	'snapd-desktop-integration?{}?stable/ubuntu-26.04',
