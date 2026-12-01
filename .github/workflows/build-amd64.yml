@@ -9,6 +9,10 @@ on:
         - 'resources/**'
         - '.vscode/**'
         - 'docs/**'
+        - 'package.json'
+        - 'pnpm-lock.yaml'
+        - 'eslint.config.mjs'
+        - 'LICENSE'
   workflow_dispatch:
 
 jobs:
