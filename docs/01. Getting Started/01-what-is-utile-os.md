@@ -3,7 +3,7 @@
 
 ## Summary
 
-We give *some* level of detail around this project in our [website's about page](https://utile-os-web.mailworker.workers.dev/about), but stick around if you're looking for more information.
+We give *some* level of detail around this project in our [website's about page](https://utile-os-web.proman4713.workers.dev/about), but stick around if you're looking for more information.
 
 The Linux desktop scene has been considered unpolished in the eyes of the average macOS or Windows user for *ages*. Trivial things to such users are simply unavailable to them on Linux, at least not by default. Utile is all about *minimal* friction.
 
@@ -15,7 +15,7 @@ Some of this is caused by accumulated power-user assumptions or 'optimal' design
 This project aims to reduce friction and increase the intuitiveness of the Linux desktop experience. It is my attempt at creating a more user-friendly Linux desktop experience (as much as I can).
 
 ## Why?
-Utile OS started as an idea for my YouTube channel, [Codeswallop](https://youtube.com/@lots_of_codeswallop), where I plan to publish a series of video essays on Linux desktop system design and UX. For these videos, I'll need to research and address various pain points in the Linux desktop - with Ubuntu particularly serving as a starting point - that gradually accumulate into inexplicable frustration for a user transitioning from another OS. [Our website](https://utile-os-web.mailworker.workers.dev/) has a thorough description of Utile OS's goals.
+Utile OS started as an idea for my YouTube channel, [Codeswallop](https://youtube.com/@lots_of_codeswallop), where I plan to publish a series of video essays on Linux desktop system design and UX. For these videos, I'll need to research and address various pain points in the Linux desktop - with Ubuntu particularly serving as a starting point - that gradually accumulate into inexplicable frustration for a user transitioning from another OS. [Our website](https://utile-os-web.proman4713.workers.dev/) has a thorough description of Utile OS's goals.
 
 The YouTube videos are meant to talk from a technically unrestricted perspective where I can present pain points and what could be done about them without consistently looking into why one solution is - or isn't - realistic from a technical/backend perspective. This will give me more room to address the vast majority of pain points from a UX-only perspective and provide a framework that a technical organisation can use to set goals and later consider technical possibilities or implementations to determine what is worth pursuing first.
 
