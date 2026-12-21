@@ -23,7 +23,7 @@ Any references to 'OOBE' in the comments in this code are short for 'Out-of-the-
 * [The Build Process](#the-build-process)
 
 ### Prerequisite Explanation
-This OS's composition could be incredibly confusing at first glance. However, as it turns out, there's rarely any documentation at all for many of the things covered in this project. As far as I'm concerned, no other Linux distribution properly documents its building process for the public. If you're new to this realm and want to contribute, check out the [Guide for New Contributors](#guide-for-new-contributors) below.
+This OS's composition could be incredibly confusing at first glance. However, as it turns out, there's rarely any documentation at all for many of the things covered in this project. As far as I'm concerned, no other complete Linux desktop properly documents its building process for the public, perhaps apart from Debian, whose main documented process [couldn't apply to us](#docker). If you're new to this realm and want to contribute, check out the [Guide for New Contributors](#guide-for-new-contributors) below.
 
 Now, and for the foreseeable future, there will only be a few things that make Utile OS what it is instead of a clone of Ubuntu:
 * APT Sources
