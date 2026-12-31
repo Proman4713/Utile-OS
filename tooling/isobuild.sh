@@ -144,6 +144,22 @@ EOF
 
 # TODO: Fix user needing to enter a password (or leaving it blank) when launching Brave
 
+# Installer white label (doesn't affect in-app distro name)
+mkdir -p "$MERGED_CHROOT_DIR/usr/share/desktop-provision/images"
+cat > "$MERGED_CHROOT_DIR/usr/share/desktop-provision/whitelabel.yaml" <<'EOF'
+app-name: "Install Utile OS"
+theme:
+	light:
+		accent-color: "#7764D8" # Yaru-purple
+	dark:
+		accent-color: "#9787FF" # Yaru-purple-dark
+pages:
+	locale: { image: utile-logo.svg, image-dark: utile-logo.svg }
+	storage-icon: { image: utile-logo.svg }
+
+EOF
+cp "$MERGED_CHROOT_DIR/usr/share/pixmaps/utile-logo.svg" "$MERGED_CHROOT_DIR/usr/share/desktop-provision/images/"
+
 # InitRAMFS changes
 chroot "$MERGED_CHROOT_DIR" /bin/bash -xlc "apt-get install -y casper
 apt-get install -y cryptsetup cryptsetup-bin cryptsetup-initramfs initramfs-tools
