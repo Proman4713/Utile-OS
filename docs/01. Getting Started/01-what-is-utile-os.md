@@ -19,12 +19,12 @@ Utile OS started as an idea for my YouTube channel, [Codeswallop](https://youtub
 
 The YouTube videos are meant to talk from a technically unrestricted perspective where I can present pain points and what could be done about them without consistently looking into why one solution is - or isn't - realistic from a technical/backend perspective. This will give me more room to address the vast majority of pain points from a UX-only perspective and provide a framework that a technical organisation can use to set goals and later consider technical possibilities or implementations to determine what is worth pursuing first.
 
-If you want to read more from me about this, I'm pleased to say that there exists an unfortunate rant in the [main repository's old readme file](https://github.com/Proman4713/Utile-OS/Proman4713/blob/main/README.old.md#why).
+If you want to read more from me about this, I'm pleased to say that there exists an unfortunate rant in the [main repository's old readme file](https://github.com/Proman4713/Utile-OS/blob/main/README.old.md#why).
 
 This project serves as a container for everything that I dare to try to address these pain points.
 
 ## Small etymology class
-'**Utile**' (pronounced 'you-tile') is an old English word that meant 'Useful' and was popularly spoken before Shakespeare decided to first write the now-famous word. It comes from Middle French and still exists in French today. I specifically picked this word to highlight the helpfulness I want to provide with this project.
+'**Utile**' (pronounced 'you-tile') is an old Middle English word that meant 'Useful' and was popularly spoken before Shakespeare decided to first write the now-famous word. It comes from Middle French and still exists in French today. I specifically picked this word to highlight the helpfulness I want to provide with this project.
 
 ## How to contribute?
 Because few people are going to be exposed to these docs here on Smithy, most technical details regarding contribution are currently not kept here but are rather available in [`CONTRIBUTING.md`](https://github.com/Proman4713/Utile-OS/blob/main/CONTRIBUTING.md) in the main Utile OS GitHub repository.

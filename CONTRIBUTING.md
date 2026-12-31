@@ -114,11 +114,11 @@ Another example is `/etc/sysctl.d/20-apparmor.conf` on the live layer only, whic
 kernel.apparmor_restrict_unprivileged_userns = 0
 kernel.apparmor_restrict_unprivileged_unconfined = 1
 ```
-This file is hardcoded with the same content as its equivalent for Ubuntu ISOs. It fixes issues were browsers like Firefox or Brave would refuse to launch in the live environment by disabling certain security features for the live environment only.
+This file is hardcoded with the same content as its equivalent for Ubuntu ISOs. It fixes issues where browsers like Firefox or Brave would refuse to launch in the live environment by disabling certain security features for the live environment only.
 
 #### Systemd
-Changes in enabled/disabled systemd units compared to Ubuntu Desktop. Currently, the only systemd unit whose status we try to enforce is `apparmor`, where we run `systemctl enable apparmor` as a potential solution to Brave's apparmor issues when preinstalled on Utile OS (rather than post-installed).
-##### Note: There are currently no longer any systemd units we try to enforce manually despite new systemd units being added through our Debian packages, since Brave Browser's solution turned out to be the apparmor configuration explained above. Even though `casper` had technically qualified for patch `006_systemd.bash` since it adds an md5check unit, we now configure casper outside of that file due to the layered filesystems.
+Changes in enabled/disabled systemd units compared to Ubuntu Desktop. There are currently no systemd units we try to enforce manually despite new systemd units being added through our Debian packages.
+##### Note: The only systemd unit whose status we ever tried to enforce is `apparmor` as a potential solution to Brave's issues when run in the live environment, but Brave Browser's solution turned out to be the apparmor configuration explained above. Even though `casper` had technically qualified for patch `006_systemd.bash` since it adds an md5check unit, we now configure casper outside of that file due to the layered filesystems.
 
 #### ISO InitRAMFS
 That one, the `initrd` file in the `casper/` directory&hellip; It's there so that the GRUB bootloader on the ISO uses it and the kernel (`vmlinuz`) to start *a* Linux system, very bare-bones. The aforementioned Casper hook in that InitRAMFS then looks for the `filesystem.squashfs` (or whatever you configure it to look for) and loads it.

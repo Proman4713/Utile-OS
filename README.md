@@ -98,5 +98,5 @@ Before starting this project, I detailed a specific plan in [an older readme](./
 Please read [01. Getting Started/What is Utile OS?](./docs/01.%20Getting%20Started/01-what-is-utile-os.md) for more information.
 
 ## Rights & Licensing
-- This project is licensed under the well-known GPL v3, which covers all the code and shell scripts written here. The license is available inside [`LICENSE.md`](LICENSE.md).
+- This project is licensed under the well-known GPL v3, which covers all the code and shell scripts written here. The license is available inside [`LICENSE`](LICENSE).
 - Media files available in [`resources/`](resources/) are licensed under Creative Commons Attribution-NonCommercial-NoDerivatives 4.0, which covers images, designs, audio, video, and anything else in that folder as long as it includes the same Creative Commons license. The license is available at [`resources/LICENSE.md`](resources/LICENSE.md).
