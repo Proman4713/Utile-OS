@@ -188,10 +188,6 @@ gparted \
 grub-efi-amd64-bin \
 grub-efi-amd64-signed \
 grub-efi-amd64-unsigned \
-gtk-im-libthai \
-ibus-hangul \
-ibus-mozc \
-ibus-unikey \
 jfsutils \
 keyutils \
 localechooser-data \
