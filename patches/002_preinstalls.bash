@@ -14,7 +14,9 @@ apt-get purge -y transmission-gtk transmission-common \
 				xul-ext-ubufox # Courtesy of Pop!_OS's ISO Builder repo
 
 #! Actually not an accessibility risk much! Only some languages are there, which means that the system somehow would've done something else if I chose Arabic, for example.
-#!	So it seems like the installer somehow does something else depending on the language chosen for the installation.
+#!	So it seems like the installer installs missing language packs when online.
+#!	If I want to make Arabic a preinstalled language, I'd have to use the same language layering system as Ubuntu, including no-languages. Not sure if Arabic *typing* is
+#!	affected.
 #!
 #! NOTE: Ubuntu preinstalls certain languages based on their user base; I already mentioned in the project documentation that we could potentially do something cleverer;
 #!	however, should font and ibus packages be removed after all? They aren't language packs...
@@ -29,7 +31,6 @@ apt-get purge -y fonts-arphic-ukai \
 				gnome-user-docs-zh-hans \
 				ibus-chewing \
 				ibus-libpinyin \
-				ibus-m17n \
 				ibus-table-cangjie \
 				ibus-table-quick-classic \
 				ibus-table-wubi \
