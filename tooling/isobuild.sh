@@ -146,16 +146,22 @@ EOF
 
 # Installer white label (doesn't affect in-app distro name)
 mkdir -p "$MERGED_CHROOT_DIR/usr/share/desktop-provision/images"
+# If you add an image and an image-dark to a page, make sure they are differently named.
+# If they aren't supposed to be, then set image-dark to null.
 cat > "$MERGED_CHROOT_DIR/usr/share/desktop-provision/whitelabel.yaml" <<'EOF'
 app-name: "Install Utile OS"
 theme:
-	light:
-		accent-color: "#7764D8" # Yaru-purple
-	dark:
-		accent-color: "#9787FF" # Yaru-purple-dark
+  light:
+    accent-color: "#7764D8" # Yaru-purple
+  dark:
+    accent-color: "#9787FF" # Yaru-purple-dark
 pages:
-	locale: { image: utile-logo.svg, image-dark: utile-logo.svg }
-	storage-icon: { image: utile-logo.svg }
+  # A bigger 'Choose your language' dialogue arguably looks better
+  locale:
+    image: null
+    image-dark: null
+  storage-icon:
+    image: utile-logo.svg
 
 EOF
 cp "$MERGED_CHROOT_DIR/usr/share/pixmaps/utile-logo.svg" "$MERGED_CHROOT_DIR/usr/share/desktop-provision/images/"
