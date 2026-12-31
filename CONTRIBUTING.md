@@ -58,10 +58,12 @@ The `casper/` directory contains a few other files:
 * `install-sources.yaml`
 
 `filesystem.manifest` contains a sorted `dpkg-query` of all the packages installed on each squashfs, and it happens to be in a `diff -U 0` format. There is no clear documentation on what `casper` uses it for, but Ubuntu and Utile OS ISOs also list the installed *Snap* packages at the end of their `.manifest` files. It could rather be used by Ubuntu's installers on Mint and Utile OS. `filesystem.manifest.full` also exists, it is used by Ubuntu ISOs with multiple `.manifest`s, such as Utile OS's two layers.
-##### Note: Each `.manifest` file is a `diff -U 0` between two `.manifest.full` files. For `filesystem` (as well as `minimal` on Ubuntu ISOs), the diff seems to be comparing between an empty `.manifest.full` file and `filesystem.manifest.full` in the ISO build directory with the `dpkg-query` output (+ the list of Snaps). Since that diff seems to be manufactured due to its date being the [1970 Unix Epoch](https://en.wikipedia.org/wiki/Unix_time), Utile OS simply appends a `+` before each line of `filesystem.manifest.full` and adds a fake diff header. For an overlay layer like `filesystem.live`, `filesystem.live.manifest` is a valid diff between `filesystem.manifest.full` and `filesystem.live.manifest.full`.
+> [!NOTE]
+> Each `.manifest` file is a `diff -U 0` between two `.manifest.full` files. For `filesystem` (as well as `minimal` on Ubuntu ISOs), the diff seems to be comparing between an empty `.manifest.full` file and `filesystem.manifest.full` in the ISO build directory with the `dpkg-query` output (+ the list of Snaps). Since that diff seems to be manufactured due to its date being the [1970 Unix Epoch](https://en.wikipedia.org/wiki/Unix_time), Utile OS simply appends a `+` before each line of `filesystem.manifest.full` and adds a fake diff header. For an overlay layer like `filesystem.live`, `filesystem.live.manifest` is a valid diff between `filesystem.manifest.full` and `filesystem.live.manifest.full`.
 
 *filesystem.size* contains the size (in bytes) of the target system root before it is compressed into SquashFS. Or, at least, that's what it appears to be from Ubuntu, Mint, and Utile's ISOs.
-##### Note: Previously, Utile OS was 'built' by downloading an Ubuntu 26.04 ISO and modifying it; during that time, a new `.squashfs` was generated, and the build script calculated its size in bytes for the `.size` file. The system installed successfully, and that `.size` value didn't cause any issues. I speculate that *this file is used for the Ubuntu installer to give a 'not enough disk space' warning when the user's disk doesn't have enough space*
+> [!NOTE]
+> Previously, Utile OS was 'built' by downloading an Ubuntu 26.04 ISO and modifying it; during that time, a new `.squashfs` was generated, and the build script calculated its size in bytes for the `.size` file. The system installed successfully, and that `.size` value didn't cause any issues. I speculate that *this file is used for the Ubuntu installer to give a 'not enough disk space' warning when the user's disk doesn't have enough space*
 
 `filesystem.manifest-remove` contains a list of packages to remove from the target system. It's only in Linux Mint in comparison with Ubuntu & Utile OS; their installer uses it. The `filesystem.live` layer serves the same purpose for Utile OS by never installing them on the target in the first place.
 
@@ -118,7 +120,8 @@ This file is hardcoded with the same content as its equivalent for Ubuntu ISOs. 
 
 #### Systemd
 Changes in enabled/disabled systemd units compared to Ubuntu Desktop. There are currently no systemd units we try to enforce manually despite new systemd units being added through our Debian packages.
-##### Note: The only systemd unit whose status we ever tried to enforce is `apparmor` as a potential solution to Brave's issues when run in the live environment, but Brave Browser's solution turned out to be the apparmor configuration explained above. Even though `casper` had technically qualified for patch `006_systemd.bash` since it adds an md5check unit, we now configure casper outside of that file due to the layered filesystems.
+> [!NOTE]
+> The only systemd unit whose status we ever tried to enforce is `apparmor` as a potential solution to Brave's issues when run in the live environment, but Brave Browser's solution turned out to be the apparmor configuration explained above. Even though `casper` had technically qualified for patch `006_systemd.bash` since it adds an md5check unit, we now configure casper outside of that file due to the layered filesystems.
 
 #### ISO InitRAMFS
 That one, the `initrd` file in the `casper/` directory&hellip; It's there so that the GRUB bootloader on the ISO uses it and the kernel (`vmlinuz`) to start *a* Linux system, very bare-bones. The aforementioned Casper hook in that InitRAMFS then looks for the `filesystem.squashfs` (or whatever you configure it to look for) and loads it.
@@ -174,7 +177,8 @@ You can run this program after you've created a basic system root filesystem (e.
 
 There is a good working example of most of these concepts in [`preseed-snaps.js`](./src/preseed-snaps.js).
 
-##### Note: You can only run `snap-preseed` *once* in a single `chroot`; the `snap-preseed` command has a `--reset` argument that you could use after modifying your Snap seed. You also need to run `snap-preseed` again after that.
+> [!NOTE]
+> You can only run `snap-preseed` *once* in a single `chroot`; the `snap-preseed` command has a `--reset` argument that you could use after modifying your Snap seed. You also need to run `snap-preseed` again after that.
 
 ### The Build Process
 Everything we've talked about so far culminates in this: how do we build an Ubuntu-based distribution such as Utile OS, why do some things but not others? This section covers the build process for Utile OS 26 AMD64. Utile OS's build process isn't expected to be perfect or foolproof, since it's still very much a work in progress&hellip;
