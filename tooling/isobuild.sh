@@ -118,6 +118,10 @@ mount -t overlay overlay \
 
 setup_chroot "$MERGED_CHROOT_DIR"
 
+if [ -d /workspace/tooling/live_overlay ]; then
+	cp -r /workspace/tooling/live_overlay/. "$MERGED_CHROOT_DIR"
+fi
+
 # This is a well-known workaround for Chromium browsers showing permission errors:
 #		[6611:6611:0804/130457.772606:FATAL:sandbox/linux/services/credentials.cc:131] Check failed: . : Permission denied (13)
 #		[0804/130458.000648:ERROR:third_party/crashpad/crashpad/util/file/file_io_posix.cc:145] open /sys/devices/system/cpu/cpu0/cpufreq/scaling_cur_freq: No such file or directory (2)
@@ -144,26 +148,8 @@ EOF
 
 # TODO: Fix user needing to enter a password (or leaving it blank) when launching Brave
 
-# Installer white label (doesn't affect in-app distro name)
+# Installer white label
 mkdir -p "$MERGED_CHROOT_DIR/usr/share/desktop-provision/images"
-# If you add an image and an image-dark to a page, make sure they are differently named.
-# If they aren't supposed to be, then set image-dark to null.
-cat > "$MERGED_CHROOT_DIR/usr/share/desktop-provision/whitelabel.yaml" <<'EOF'
-app-name: "Install Utile OS"
-theme:
-  light:
-    accent-color: "#7764D8" # Yaru-purple
-  dark:
-    accent-color: "#9787FF" # Yaru-purple-dark
-pages:
-  # A bigger 'Choose your language' dialogue arguably looks better
-  locale:
-    image: null
-    image-dark: null
-  storage-icon:
-    image: utile-logo.svg
-
-EOF
 cp "$MERGED_CHROOT_DIR/usr/share/pixmaps/utile-logo.svg" "$MERGED_CHROOT_DIR/usr/share/desktop-provision/images/"
 
 # InitRAMFS changes

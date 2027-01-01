@@ -1,0 +1,17 @@
+# If you add an image and an image-dark to a page, make sure they are differently named.
+# If they aren't supposed to be, then set image-dark to null.
+# This doesn't affect in-app distro name. We'd need to fork or somehow patch the installer
+#   for that.
+app-name: "Install Utile OS"
+theme:
+  light:
+    accent-color: "#7764D8" # Yaru-purple
+  dark:
+    accent-color: "#9787FF" # Yaru-purple-dark
+pages:
+  # A bigger 'Choose your language' dialogue without a logo arguably looks better
+  locale:
+    image: null
+    image-dark: null
+  storage-icon:
+    image: utile-logo.svg
