@@ -1,11 +1,8 @@
 <svg width="4096" height="4096" viewBox="0 0 4096 4096" fill="none" xmlns="http://www.w3.org/2000/svg">
 <g clip-path="url(#clip0_211_386)">
 <g clip-path="url(#clip1_211_386)">
-<rect width="4096" height="4096" fill="#9169B3"/>
-<rect width="4096" height="4096" fill="black" fill-opacity="0.6"/>
-<g filter="url(#filter0_f_211_386)">
-<rect width="4096" height="4096" fill="url(#paint0_radial_211_386)"/>
-</g>
+<rect width="4096" height="4096" fill="url(#paint0_linear_211_386)"/>
+<rect width="4096" height="4096" fill="black" fill-opacity="0.8"/>
 </g>
 <g clip-path="url(#clip2_211_386)">
 <path d="M348 2248C265.157 2248 198 2180.84 198 2098V1998C198 1915.16 265.157 1848 348 1848H848C930.843 1848 998 1915.16 998 1998V2098C998 2180.84 930.843 2248 848 2248H348Z" fill="url(#paint1_linear_211_386)"/>
@@ -24,15 +21,10 @@
 </g>
 </g>
 <defs>
-<filter id="filter0_f_211_386" x="-757.2" y="-757.2" width="5610.4" height="5610.4" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
-<feFlood flood-opacity="0" result="BackgroundImageFix"/>
-<feBlend mode="normal" in="SourceGraphic" in2="BackgroundImageFix" result="shape"/>
-<feGaussianBlur stdDeviation="378.6" result="effect1_foregroundBlur_211_386"/>
-</filter>
-<radialGradient id="paint0_radial_211_386" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(2048 2048) rotate(90) scale(2418.5)">
-<stop offset="0.432692" stop-color="#69B391"/>
+<linearGradient id="paint0_linear_211_386" x1="0" y1="0" x2="2331.8" y2="3072.82" gradientUnits="userSpaceOnUse">
+<stop stop-color="white"/>
 <stop offset="1" stop-color="#9169B3"/>
-</radialGradient>
+</linearGradient>
 <linearGradient id="paint1_linear_211_386" x1="598" y1="1848" x2="598" y2="2248" gradientUnits="userSpaceOnUse">
 <stop stop-color="#A6855F"/>
 <stop offset="1" stop-color="#A98861"/>
