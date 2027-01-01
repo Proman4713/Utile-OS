@@ -10,7 +10,7 @@ fs.mkdirSync(path.join(overlayPath, ".disk"), { recursive: true });
 
 fs.writeFileSync(
 	path.join(overlayPath, ".disk", "info"),
-	`Utile OS 26 "Abstract Assembly" - Release amd64 (${SCRIPT_VERSION})`
+	`Utile OS 27 "Abstract Assembly" - Release amd64 (${SCRIPT_VERSION})`
 );
 
 fs.writeFileSync(

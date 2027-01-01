@@ -1,4 +1,4 @@
-name: Build Utile OS 26 AMD64
+name: Build Utile OS 27 AMD64
 
 on:
   push:

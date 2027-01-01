@@ -1,5 +1,5 @@
 # Contributing to Utile OS
-[![Build Utile OS 26 AMD64](https://github.com/Proman4713/Utile-OS/actions/workflows/build-amd64.yml/badge.svg)](https://github.com/Proman4713/Utile-OS/actions/workflows/build-amd64.yml)
+[![Build Utile OS 27 AMD64](https://github.com/Proman4713/Utile-OS/actions/workflows/build-amd64.yml/badge.svg)](https://github.com/Proman4713/Utile-OS/actions/workflows/build-amd64.yml)
 
 ###### [Debian packages](https://github.com/Proman4713/Utile-OS-debian), [APT repository](https://github.com/Proman4713/Utile-OS-apt)
 
@@ -69,7 +69,7 @@ The `casper/` directory contains a few other files:
 
 `vmlinuz` and `initrd` are the most complicated. In essence, they are just a compressed image of the Linux kernel and an InitRAMFS, respectively. What's complicated, though, is how they *end up* in the ISO's `casper/` directory when *no functional Linux system exists there.* We'll talk about that in [the build process](#the-build-process).
 
-The `install-sources.yaml` file is yet another [undocumented bit of Canonical magic](https://discourse.ubuntu.com/t/automated-server-installer-config-file-reference/16613/46); this is its value for Utile OS 26 (Ubuntu 26.04.1):
+The `install-sources.yaml` file is yet another [undocumented bit of Canonical magic](https://discourse.ubuntu.com/t/automated-server-installer-config-file-reference/16613/46); this is its value for Utile OS 27 (Ubuntu 26.04.3):
 ```yaml
 kernel:
   default: linux-generic-hwe-24.04
@@ -181,7 +181,7 @@ There is a good working example of most of these concepts in [`preseed-snaps.js`
 > You can only run `snap-preseed` *once* in a single `chroot`; the `snap-preseed` command has a `--reset` argument that you could use after modifying your Snap seed. You also need to run `snap-preseed` again after that.
 
 ### The Build Process
-Everything we've talked about so far culminates in this: how do we build an Ubuntu-based distribution such as Utile OS, why do some things but not others? This section covers the build process for Utile OS 26 AMD64. Utile OS's build process isn't expected to be perfect or foolproof, since it's still very much a work in progress&hellip;
+Everything we've talked about so far culminates in this: how do we build an Ubuntu-based distribution such as Utile OS, why do some things but not others? This section covers the build process for Utile OS 27 AMD64. Utile OS's build process isn't expected to be perfect or foolproof, since it's still very much a work in progress&hellip;
 
 ---
 
@@ -238,7 +238,7 @@ Now, inside that **Docker container,** a *lot* happens before the rest of the wo
 * creates a new [ESP](https://wiki.archlinux.org/title/EFI_system_partition) image with the contents of the `/EFI/` directory.
 * puts the md5sum of everything in the ISO workdir in `/md5sum.txt`.
 	* Previously, this only excluded `md5sum.txt` itself from the calculations; however, `livecd-rootfs` introduced me to new exclusions.
-* compresses the ISO workdir into an ISO file with the appropriate metadata, adds the MBR boot sector and the ESP image as a partition in the process, and generates both Rock-Ridge and Joliet filesystem trees for compatibility reasons, finally giving us a Utile OS 26 AMD64 ISO&hellip;
+* compresses the ISO workdir into an ISO file with the appropriate metadata, adds the MBR boot sector and the ESP image as a partition in the process, and generates both Rock-Ridge and Joliet filesystem trees for compatibility reasons, finally giving us a Utile OS 27 AMD64 ISO&hellip;
 
 Most of the vagueness here comes from us simply not having enough documentation from Canonical or control over Utile OS's installer. We're not done yet, though, because we still haven't covered what **the build script** does&hellip;
 

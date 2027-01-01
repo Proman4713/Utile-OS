@@ -30,7 +30,7 @@ const SNAPS = [
 	'ubuntu-desktop-bootstrap?{ "classic": true }?26.04/stable'
 ];
 const ARCHITECTURE = 'amd64';
-const UTILE_VERSION = '26';
+const UTILE_VERSION = '27';
 const API = 'https://api.snapcraft.io/v2';
 const SNAP_SERIES = 16;
 const SNAP_ACCOUNT = 'wrtkSz6GPFgTcq4LGAN5OdKkGtyWEt3n';

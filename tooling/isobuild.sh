@@ -444,7 +444,7 @@ xorriso -as mkisofs \
 	-iso-level 3 \
 	-J -joliet-long \
 	-full-iso9660-filenames \
-	-volid "Utile OS 26 amd64" \
+	-volid "Utile OS 27 amd64" \
 	--mbr-force-bootable \
 	-b boot/grub/i386-pc/eltorito.img \
 		-no-emul-boot \
