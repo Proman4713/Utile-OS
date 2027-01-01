@@ -98,5 +98,8 @@ Before starting this project, I detailed a specific plan in [an older readme](./
 Please read [01. Getting Started/What is Utile OS?](./docs/01.%20Getting%20Started/01-what-is-utile-os.md) for more information.
 
 ## Rights & Licensing
-- This project is licensed under the well-known GPL v3, which covers all the code and shell scripts written here. The license is available inside [`LICENSE`](LICENSE).
-- Media files available in [`resources/`](resources/) are licensed under Creative Commons Attribution-NonCommercial-NoDerivatives 4.0, which covers images, designs, audio, video, and anything else in that folder as long as it includes the same Creative Commons license. The license is available at [`resources/LICENSE.md`](resources/LICENSE.md).
+- Code, configuration, documentation, and installer slide HTML/text are licensed under the well-known [GPL-3.0](LICENSE) unless otherwise noted in a file.
+- Wallpapers ([`resources/media/`](resources/media/)), artwork, and original installer slide illustrations — **excluding brand assets** — are licensed under [Creative Commons Attribution-NonCommercial-NoDerivatives 4.0](resources/media/LICENSE.md).
+- The 'Utile OS' name, logos, and other brand assets are **not** covered by either licence, wherever they appear. All Rights Reserved. You may share them unmodified if you're referring to this project or include them in any unmodified Utile OS builds. Modified distributions must replace them.
+
+Any third-party material keeps its own licence.

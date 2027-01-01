@@ -1,0 +1,1 @@
+Copyright applies. See [Rights & Licensing](https://github.com/Proman4713/Utile-OS/blob/main/README.md#rights--licensing) for information on the licences applying.
